@@ -93,5 +93,5 @@ An AI-powered interview preparation app that generates personalized questions an
 
 <p>
   <a href="https://www.linkedin.com/in/viviane-de-souza-fernandes/?isSelfProfile=true">LinkedIn</a> ·
-  <a href="mailto:rt.viviane.souza@gmail.com">Email</a> ·
+  <a href="mailto:rt.viviane.souza@gmail.com">Email</a> 
 </p>
